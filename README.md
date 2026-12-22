@@ -6,6 +6,16 @@ Type part of a name and the results appear straight away. Then open the file, or
 
 ![QuickFind showing search results](screenshot.png)
 
+## How fast is it?
+
+Measured on an everyday 8-core Windows 11 PC with 1.49 million files and folders:
+
+| | Time |
+| --- | --- |
+| Open and ready to search | **Under 1 second** |
+| Typical search | **Under 0.05 seconds** |
+| New files show up in results | **About 1 second** |
+
 ## Install
 
 ### [⬇ Download QuickFind for Windows](https://github.com/squaggler/quickfind/releases/latest/download/QuickFind-Setup.exe)
